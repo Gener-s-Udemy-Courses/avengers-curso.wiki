@@ -1,7 +1,6 @@
-# header
+[Home](Home)
 
-
-## Bosy
+[Información](Contact) 
 
 
 ### Footer
